@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|c:\\users\\st310-05\\desktop\\lll\\wpf_8\\wpf_8\\userformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|solutionrelative:wpf_8\\userformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|c:\\users\\st310-05\\desktop\\lll\\wpf_8\\wpf_8\\pages\\listpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|solutionrelative:wpf_8\\pages\\listpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|c:\\users\\st310-05\\desktop\\lll\\wpf_8\\wpf_8\\listpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|solutionrelative:wpf_8\\listpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|c:\\users\\st310-05\\desktop\\lll\\wpf_8\\wpf_8\\userformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|solutionrelative:wpf_8\\userformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|c:\\users\\st310-05\\desktop\\lll\\wpf_8\\wpf_8\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|solutionrelative:wpf_8\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|c:\\users\\st310-05\\desktop\\lll\\wpf_8\\wpf_8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|solutionrelative:wpf_8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|c:\\users\\st310-05\\desktop\\lll\\wpf_8\\wpf_8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25ADB7AA-C82F-4005-9255-48F51AB89BE5}|WPF_8\\WPF_8.csproj|solutionrelative:wpf_8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 415,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserFormPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\UserFormPage.xaml.cs",
+              "RelativeDocumentMoniker": "WPF_8\\UserFormPage.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\UserFormPage.xaml.cs",
+              "RelativeToolTip": "WPF_8\\UserFormPage.xaml.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAlwEEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T09:51:43.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserFormPage.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\UserFormPage.xaml",
+              "RelativeDocumentMoniker": "WPF_8\\UserFormPage.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\UserFormPage.xaml",
+              "RelativeToolTip": "WPF_8\\UserFormPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-16T09:46:25.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\User.cs",
+              "RelativeDocumentMoniker": "WPF_8\\User.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\User.cs",
+              "RelativeToolTip": "WPF_8\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T09:06:33.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\ListPage.xaml.cs",
+              "RelativeDocumentMoniker": "WPF_8\\ListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\ListPage.xaml.cs",
+              "RelativeToolTip": "WPF_8\\ListPage.xaml.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAgwEAAAABOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T08:58:45.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\Pages\\ListPage.xaml",
+              "RelativeDocumentMoniker": "WPF_8\\Pages\\ListPage.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\Pages\\ListPage.xaml",
+              "RelativeToolTip": "WPF_8\\Pages\\ListPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-16T08:46:54.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WPF_8\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\MainWindow.xaml",
+              "RelativeToolTip": "WPF_8\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-16T07:36:36.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WPF_8\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\lll\\WPF_8\\WPF_8\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WPF_8\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T07:36:35.491Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 105,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
